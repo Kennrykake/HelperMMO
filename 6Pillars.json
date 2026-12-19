@@ -1,0 +1,761 @@
+{
+  "id": "8d52eccf-bc25-4f04-b4c3-34a707035e89",
+  "name": "6Pillars",
+  "author": "PokeMMOResources(ES)",
+  "linkTitle": "PokeMMO Resources (Web)",
+  "linkUrl": "https:\/\/crescentschaos.github.io\/pokemmo-resources\/tools\/gymrerun\/sixpillar\/",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title1": "Lavacalda(Hoenn)",
+      "title2": "Lidera: Blastoise + Togekiss",
+      "notes": "Blas(Salpicar)+Toge(Refuerzo)",
+      "alertText": "",
+      "extraAlerts": [
+        "Prob - 4 turn | Cura si blast baja de vida"
+      ],
+      "branches": [
+        {
+          "label": "VS→Houndoom\/85Arcanine",
+          "title2": "Blast(Salpicar)+Toge(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Prob - 4 turn | Cura si blast baja de vida"
+          ],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 2,
+      "title1": "Azuliza (Hoenn)",
+      "title2": "Lidera: Blastoise + Vanilluxe",
+      "notes": "Blas(Salpicar)+Vani(Ventisca)",
+      "alertText": "",
+      "extraAlerts": [
+        "Cura si Vanilluxe muere"
+      ],
+      "branches": [],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 3,
+      "title1": "Arborada (Hoenn)",
+      "title2": "Lidera: Blastoise + Weezing",
+      "notes": "T1-Blast(Salpicar)+Weez(Explosión)\nT2-Typh(Estallido)+Toge(Vozarrón)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Smellow",
+          "title2": "T1-Blast(Sorpresa→smell)+Weez(Explosión)\nT2-Vani(Ventisca)+Toge(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 4,
+      "title1": "Malvalona (Hoenn)",
+      "title2": "Lidera: Typhlosion + Garchomp",
+      "notes": "Typh(Estallido)+Garch(Garra Dragón)",
+      "alertText": "",
+      "extraAlerts": [
+        "Debes curar ahora"
+      ],
+      "branches": [
+        {
+          "label": "VS→Zebstrika",
+          "title2": "T1-Typh(Estallido)+Garch→Togekiss\nT2-Typh(Estallido)+Toge(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Debes curar ahora"
+          ],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 5,
+      "title1": "Férrica (Hoenn)",
+      "title2": "Lidera: Blastoise + Weezing",
+      "notes": "Blast(Salpicar)+Weez(Buena Baza)",
+      "alertText": "Cambia a → Kanto",
+      "extraAlerts": [],
+      "branches": [],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 6,
+      "title1": "Carmín(Kanto)",
+      "title2": "Lidera: Typhlosion + Garchomp",
+      "notes": "Typh(Estallido)+Garch(Garra Dragón)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Politoed",
+          "title2": "T1 Typh(Rapidez)+Garch(Terremoto)\nT2 Vani(Ventisca)+Garch(Terremoto)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Si muere Vani→Toge(Voza) (Se necesita curar typh+Vani)"
+          ],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 7,
+      "title1": "Canela(Kanto)",
+      "title2": "Lidera: Blastoise + Weezing",
+      "notes": "",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Arca\/Chari\/Typh",
+          "title2": "T1-Blas(Salpicar)+Weez→Vanilluxe\nT2-Blas(Salpicar)+Vani(Ventisca)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        },
+        {
+          "label": "VS→Flareon",
+          "title2": "T1-Blas(Salpicar)+Weez(Danza Lluvia)\nT2-Blas(Salpicar)+Weez(Buena Baza)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        },
+        {
+          "label": "VS→Moltres(Tiene Chansey)",
+          "title2": "Blas(Salpicar)+Weez(Buena Baza)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Baza especialmente en Blissey\/Chansey"
+          ],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 8,
+      "title1": "Azulona(Kanto)",
+      "title2": "Lidera: Blastoise + Weezing",
+      "notes": "T1-Blas(Salpicar)+Weez(Explosión)\nT2-Typh(Estallido)+Toge(Vozarrón)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Victreebel",
+          "title2": "T1-Blas→Typhlosion+Weez→Garchomp\nT2-Typh(Estallido)+Garch(Garra Dragón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 9,
+      "title1": "Azafrán(Kanto)",
+      "title2": "Lidera Typhlosion + Garchomp",
+      "notes": "Typh(Estallido)+Garch(Garra Dragón)",
+      "alertText": "",
+      "extraAlerts": [
+        "Ahora debes curar"
+      ],
+      "branches": [
+        {
+          "label": "VS→Espeon\/Wobbuffet",
+          "title2": "T1-Typh(Estallido)+Garch(Terremoto)\nT2-Toge(Vozarrón)+Garch(Terremoto)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Ahora debes curar"
+          ],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 10,
+      "title1": "Plateada(Kanto)",
+      "title2": "Lidera: Blastoise + Weezing",
+      "notes": "",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Golem\/Toxicroak",
+          "title2": "Blas(Salpicar)+Weez(Buena Baza)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Cura si necesitas",
+            "Cambia a → Sinnoh"
+          ],
+          "branches": []
+        },
+        {
+          "label": "VS→Ludicolo\/Aerodactyl",
+          "title2": "T1-Blas(Salpicar)+Weez(Explosión)\nT2-Toge(Vozarrón)+Garch(Terremoto)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Cura si necesitas",
+            "Cambia a → Sinnoh"
+          ],
+          "branches": []
+        },
+        {
+          "label": "VS→Swampert",
+          "title2": "T1-Blas(Salpicar)+Weez(Explosión)\nT2-Typh(Estallido)+Toge(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Cura si necesitas",
+            "Cambia a → Sinnoh"
+          ],
+          "branches": []
+        }
+      ],
+      "isOptional": true
+    },
+    {
+      "stepNumber": 11,
+      "title1": "Vetusta(Sinnoh)",
+      "title2": "Lidera: Typhlosion + Togekiss",
+      "notes": "Typh(Rapidez)+Toge(Vozarrón)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Ninnetales",
+          "title2": "T1-Typh(Calcinación)+Toge(Vozarrón)\nT2-Typh(Calcinación)+Toge→Weezing\nT3-Typh(Calcinación)+Weez(Buena Baza)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Cura si Typhlosion fue dañado"
+          ],
+          "branches": []
+        },
+        {
+          "label": "VS→Whimsicott",
+          "title2": "T1-Typh(Estallido)+Toge→Weezing\nT2-Typh(Estallido)+Weez(Calcinación)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        },
+        {
+          "label": "VS→Roserade",
+          "title2": "Typh(Estallido)+Toge(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 12,
+      "title1": "Rocavelo(Sinnoh)",
+      "title2": "Lidera: Typhlosion + Togekiss",
+      "notes": "Typh(Estallido)+Toge(Refuerzo)",
+      "alertText": "",
+      "extraAlerts": [
+        "Cura si Typhlosion fue dañado"
+      ],
+      "branches": [
+        {
+          "label": "VS→Infernape",
+          "title2": "Typh(Estallido)+Toge(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Cura si Typhlosion fue dañado"
+          ],
+          "branches": []
+        },
+        {
+          "label": "VS→Mienshao",
+          "title2": "Typh(Calcinación)+Toge(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Cura si Typhlosion fue dañado"
+          ],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 13,
+      "title1": "Pirita(Sinnoh)",
+      "title2": "Blastoise + Weezing",
+      "notes": "Blas(Salpicar)+Weez(Buena Baza)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Probopass",
+          "title2": "T1-Blas(Salpicar)+Weez→Vanilluxe\nT2-Blas(Salpicar)+Vani(Ventisca)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        },
+        {
+          "label": "VS→Tyranitar y Excadrill",
+          "title2": "Blas(Salpicar)+Weez(Buena Baza)",
+          "notes": "El Baza va especialmente en Cradily",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": [
+            {
+              "label": "Si en T2→aparece Cradily y Slowbro",
+              "title2": "• Si Weezing muere de un golpe por un crítico físico hay que sacar a Vanilluxe\n\nBlas(Salpicar)+Vani(Ventisca)",
+              "notes": "",
+              "alertText": "",
+              "isDropdownMenu": false,
+              "extraAlerts": [],
+              "branches": []
+            }
+          ]
+        },
+        {
+          "label": "Si en T2→aparece Cradily y Slowbro",
+          "title2": "• Si Weezing muere de un golpe por un crítico físico hay que sacar a Vanilluxe\n\nBlas(Salpicar)+Vani(Ventisca)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 14,
+      "title1": "Pradera(Sinnoh)",
+      "title2": "Lideran: Blastoise + Weezing",
+      "notes": "T1-Blas(Sorpresa→Sharp)+Weez(Explosión)\nT2-Toge(Vozarrón)+Garch(Terremoto)",
+      "alertText": "",
+      "extraAlerts": [
+        "Cura si garchomp fue dañado",
+        "Cambia a → Johto"
+      ],
+      "branches": [],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 15,
+      "title1": "Orquídea(Johto)",
+      "title2": "Lideran: Togekiss + Garchomp",
+      "notes": "Toge(Vozarrón)+Garch(Terremoto)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 16,
+      "title1": "Trigal(Johto)",
+      "title2": "Lideran:  Garchomp(1)+Togekiss(2)",
+      "notes": " Garch(Terremoto)+Toge(Vozarrón)",
+      "alertText": "",
+      "extraAlerts": [
+        "Envía a Typh si muere Garchomp",
+        "Necesitas curar"
+      ],
+      "branches": [],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 17,
+      "title1": "Olivo(Johto)",
+      "title2": "Lideran: Typhlosion + Weezing",
+      "notes": "Typh(Estallido)+Weez(Buena Baza)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Metagross",
+          "title2": "T1-Typh(Estallido)+Weez(Explosión)\nT2-Toge(Vozarrón)+Garch(Terremoto)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 18,
+      "title1": "Malva(Johto)",
+      "title2": "Lideran: Blastoise +  Vanilluxe",
+      "notes": "Blas(Salpicar)+Vani(Ventisca)",
+      "alertText": "",
+      "extraAlerts": [
+        "Pidgeot→20% →AeroScarfNosRetroceda30%, puede +4 turns → Necesitas curar si usaste explosión en Olivo"
+      ],
+      "branches": [
+        {
+          "label": "VS→Zapdos\/Pelipper",
+          "title2": "Blas(Salpicar)+Vani(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Pidgeot→20% →AeroScarfNosRetroceda30%, puede +4 turns → Necesitas curar si usaste explosión en Olivo"
+          ],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 19,
+      "title1": "Endrino(Johto)",
+      "title2": "Lideran: Blastoise + Weezing ",
+      "notes": "T1-Blas(Salpicar)+Weez(Explosión)\nT2-Toge(Vozarrón)+Vani(Ventisca)",
+      "alertText": "",
+      "extraAlerts": [
+        "Debes curar ahora"
+      ],
+      "branches": [
+        {
+          "label": "VS→Blastoise",
+          "title2": "T1-Blas(Sorpr→Blas)+Weez(Explosión)\nT2-Toge(Vozarrón)+Vani(Ventisca)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Debes curar ahora"
+          ],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 20,
+      "title1": "Caoba(Johto)",
+      "title2": "Lideran: Weezing + Garchomp",
+      "notes": "Debe morir Garchomp, si no lo hace rindete",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Articuno\/Wailmer",
+          "title2": "T1-Weez(Explosión)+Garch(Garra→Art\/Wail)\nT2-Typh(Estallido)+Toge(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Debe morir Garchomp o rindete | Debes curar los PP de Typhlosion, viaja a → Teselia"
+          ],
+          "branches": []
+        },
+        {
+          "label": "VS→Froslass",
+          "title2": "T1-Weez(Explosión)+Garch(Día Soleado)\nT2-Typh(Estallido)+Blas(Salpicar)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Debe morir Garchomp o rindete | Debes curar los PP de Typhlosion, viaja a → Teselia"
+          ],
+          "branches": []
+        },
+        {
+          "label": "VS→Glalie",
+          "title2": "T1-Weez(Explosion)+Garch→Blastoise\nT2-Typh(Estallido)+Garch(Terremoto)\nT3-Toge(Vozarrón)+Garch(Terremoto)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Debe morir Blastoise o rindete | Debes curar (Recomendado) Cambia a → Teselia"
+          ],
+          "branches": []
+        },
+        {
+          "label": "VS→Mamoswine",
+          "title2": "T1-Weez(Explosión+Garch(Garra→Mamos)\nT2-Blas(Salpicar)+Typh(Estallido)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Debe morir Garchomp o rindete | Debes curar los PP de Typhlosion, viaja a → Teselia"
+          ],
+          "branches": []
+        }
+      ],
+      "isOptional": true
+    },
+    {
+      "stepNumber": 21,
+      "title1": "Porcelana(Teselia)",
+      "title2": "Lideran: Blastoise + Vanilluxe",
+      "notes": "Blas(Salpicar)+Vani(Ventisca)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 22,
+      "title1": "Gres(Fuego)(Teselia)",
+      "title2": "Lideran: Garchomp + Togekiss",
+      "notes": "Garch(Terremoto)+Toge(Vozarrón)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Ninetales\/Stoutland",
+          "title2": "Garch(Refuerzo)+Toge(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 23,
+      "title1": "Gres(Planta)(Teselia)",
+      "title2": "Lideran: Typhlosion + Togekiss",
+      "notes": "Typh(Calcinación)+Toge(Vozarrón)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Leavanny",
+          "title2": "Typh(Estallido)+Toge(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 24,
+      "title1": "Gres(Agua)(Teselia)",
+      "title2": "Lideran: Typhlosion + Togekiss",
+      "notes": "Typh(Estallido)+Toge(Vozarrón)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Froatzel",
+          "title2": "T1-Typh→Vanilluxe+Toge(Vozarrón)\nT2-Vani(Vozarrón)+Toge(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 25,
+      "title1": "Loza(Teselia)",
+      "title2": "Lideran: Blastoise + Vanilluxe",
+      "notes": "",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Braviary\/Mandibuzz",
+          "title2": "Blas(Salpicar)+Vani(Ventisca)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        },
+        {
+          "label": "VS→Swanna\/Whimsicott",
+          "title2": "Blas(Ventisca)+Vani(Ventisca)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        },
+        {
+          "label": "VS→Unfezant",
+          "title2": "T1-Blas→Weezing+Vani(Ventisca)\nT2-Weez(Buena Baza)+Vani(Ventisca)\n",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 26,
+      "title1": "Mayólica(Teselia)",
+      "title2": "Lideran: Blastoise + Weezing",
+      "notes": "T1-Blas(Salpicar)+Weez(Explosión)\nSi hay Emolga\/Galvantula en T1 Usa Sorpresa en ellos y no Salpicar\nT2-Typh(Estallido)+Toge(Vozarrón)",
+      "alertText": "",
+      "extraAlerts": [
+        "Debes curar ahora"
+      ],
+      "branches": [
+        {
+          "label": "T2 VS→Galvantula",
+          "title2": "T2: Typh(Rapidez)+Toge(Vozarrón)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Debes curar ahora"
+          ],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 27,
+      "title1": "Caolín(Teselia)",
+      "title2": "Lideran: Typhlosion + Vanilluxe",
+      "notes": "Typh(Estallido)+Vani(Ventisca)",
+      "alertText": "",
+      "extraAlerts": [
+        "Ahora debes curar"
+      ],
+      "branches": [
+        {
+          "label": "Emboar no muere y mata a Vanilluxe",
+          "title2": "Debes sacar a Blastoise\nTyph(Estallido)+Blas(Ventisca)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Ahora debes curar"
+          ],
+          "branches": []
+        },
+        {
+          "label": "Lapras no muere y mata a Typhlosion",
+          "title2": "Sacar a Garchomp\nGarch(Terremoto)+Vani(Ventisca)",
+          "notes": "Si muere Vani saca a Togekiss(Vozarrón)",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Ahora debes curar"
+          ],
+          "branches": []
+        },
+        {
+          "label": "Samurott no muere y mata a Typhlosion",
+          "title2": "Saca a Togekiss\nToge(Vozarrón)+Vani(Ventisca)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [
+            "Ahora debes curar"
+          ],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 28,
+      "title1": "Fayenza(Teselia)",
+      "title2": "Lideran: Blastoise + Weezing",
+      "notes": "Blas(Salpicar)+Weez(Danza Lluvia)\n(Weez puede usar luego de esto Buena Baza)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Sableye",
+          "title2": "T1-Blas(Salpicar)+Weez(Explosión)\nSaca a Togekiss + Any (Venti, Esta, Terre)\nT2-Toge(Vozarrón)+Any(Venti, Esta, Terre)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        },
+        {
+          "label": "VS→Torterra",
+          "title2": "Blas(Salpicar)+Weez(Buena Baza)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    },
+    {
+      "stepNumber": 29,
+      "title1": "Esmalte(Teselia)",
+      "title2": "Lideran: Weezing + Garchomp",
+      "notes": "• Si tienes solo 3.45Min, Garchomp debe morir; Weez y Typh Vivos\nT1-Weez(Explosión)+Garch(Día Soleado)\nT2-Typh(Estallido)+Toge(Vozarrón)",
+      "alertText": "",
+      "extraAlerts": [],
+      "branches": [
+        {
+          "label": "VS→Stantler",
+          "title2": "T1-Weez(Explosión)+Garch→Typhlosion\nT2-Toge(Vozarrón)+Garch(Terremoto)",
+          "notes": "",
+          "alertText": "",
+          "isDropdownMenu": false,
+          "extraAlerts": [],
+          "branches": []
+        }
+      ],
+      "isOptional": false
+    }
+  ]
+}
