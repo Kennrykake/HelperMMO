@@ -21,6 +21,20 @@ Custom route and guide manager with an interactive floating overlay for **PokeMM
 * **Menú final:** Al terminar un tramo muestra **Reiniciar ruta** y **Cerrar programa**, y habilita **Hacer extras** solo si hay pasos extras disponibles.
 * **Temas e idioma:** Compatible con **Español** e **Inglés**, opacidad ajustable, ventana redimensionable y temas del **Dispositivo**, **Oscuro**, **Claro** y **Dorado**.
 
+* **Imágenes en los textos:** Escribe `[img:https://...]` en títulos, notas, avisos u opciones. Formatos PNG, JPEG, WebP, GIF (imagen fija) y BMP, hasta 2 MB y 2048 × 2048 píxeles. PNG y WebP conservan la transparencia.
+* **Enlace por ruta:** Añade un enlace (por ejemplo, una guía o video); antes de abrirlo se muestra la dirección de destino.
+
+### Instalación
+
+* **Android (6.0 o superior):** Descarga el `.apk` desde **Releases**, permite la instalación desde esa fuente y concede el permiso para mostrar sobre otras apps.
+* **Windows:** Descarga el `.exe` desde **Releases** y ábrelo. No está firmado, así que SmartScreen puede avisar: **Más información → Ejecutar de todas formas**. Hazlo solo con archivos descargados de este repositorio.
+
+### Pasar rutas entre móvil y PC
+
+1. Exporta la ruta a un archivo `.json`.
+2. Cópialo al otro equipo (cable, Drive, Discord, etc.).
+3. Impórtalo. Cada importación crea una copia nueva; las imágenes necesitan internet la primera vez.
+
 ### Funciones exclusivas de PC
 
 * **Atajos de teclado globales (Global Hotkeys):** Controla **Siguiente paso**, **Paso anterior** y **Minimizar/expandir** la burbuja sin quitarle el foco a la ventana del juego.
@@ -41,7 +55,7 @@ Custom route and guide manager with an interactive floating overlay for **PokeMM
 * **No afiliación:** HelperMMO es un proyecto independiente para **PokeMMO** creado por Kennrykake. No tiene relación oficial, patrocinio ni respaldo de PokeMMO ni de los dueños de sus marcas.
 * **Uso permitido:** Úsalo como apoyo personal al jugar. No le des usos ilegales ni distribuyas versiones modificadas como oficiales sin permiso.
 * **Rutas de terceros:** Cada usuario es responsable de los archivos JSON de rutas o guías que cree, importe o comparta.
-* **Privacidad:** Tus ajustes y rutas se guardan de forma local en tu dispositivo, sin envío a servidores externos ni recolección oculta de datos. Los enlaces externos (como Discord o Linktree) se rigen por sus propias políticas.
+* **Privacidad:** Tus ajustes y rutas se guardan de forma local en tu dispositivo, sin recolección oculta de datos ni envío de tus datos a servidores externos. Si una ruta incluye imágenes, la app las descarga desde su enlace y las guarda en tu dispositivo; el servidor de la imagen puede ver tu dirección IP. Los enlaces externos (como Discord o Linktree) se rigen por sus propias políticas.
 * **Responsabilidad:** La app se ofrece tal cual está, sin garantías de funcionamiento sin fallos ni continuidad. Puede cambiar o detenerse en cualquier momento, y el autor no se responsabiliza por errores en rutas, cambios del juego, avisos del sistema al instalar el APK o ejecutar el programa, ni el uso que cada jugador le dé en su cuenta.
 
 ---
@@ -64,6 +78,20 @@ Custom route and guide manager with an interactive floating overlay for **PokeMM
 * **End Menu:** When finishing a section, it shows **Restart route** and **Close app**, and enables **Do extras** only when extra steps are available.
 * **Themes & Language:** Supports **Spanish** and **English**, adjustable opacity, resizable window, and **Device**, **Dark**, **Light**, and **Gold** themes.
 
+* **Images in text:** Write `[img:https://...]` in titles, notes, alerts or options. PNG, JPEG, WebP, GIF (still image) and BMP, up to 2 MB and 2048 × 2048 pixels. PNG and WebP keep their transparency.
+* **Route link:** Add a link (for example, a guide or video); the destination address is shown before it opens.
+
+### Installation
+
+* **Android (6.0 or later):** Download the `.apk` from **Releases**, allow installation from that source, and grant the permission to display over other apps.
+* **Windows:** Download the `.exe` from **Releases** and open it. It is not signed, so SmartScreen may warn you: **More info → Run anyway**. Only do this with files downloaded from this repository.
+
+### Moving routes between phone and PC
+
+1. Export the route to a `.json` file.
+2. Copy it to the other device (cable, Drive, Discord, etc.).
+3. Import it. Each import creates a new copy; images need internet the first time.
+
 ### PC Exclusive Features
 
 * **Global Hotkeys:** Trigger **Next step**, **Previous step**, and **Minimize/expand** the bubble without stealing focus from the game window.
@@ -84,5 +112,5 @@ Custom route and guide manager with an interactive floating overlay for **PokeMM
 * **Non-Affiliation:** HelperMMO is an independent helper project for **PokeMMO** created by Kennrykake. It is not officially affiliated with, sponsored by, or endorsed by PokeMMO or its trademark owners.
 * **Permitted Use:** Use it as a personal reference while playing. Do not use it for unlawful purposes or distribute modified builds as official releases without permission.
 * **Third-Party Routes:** Each user is responsible for the JSON route or guide files they create, import, or share.
-* **Privacy:** Your settings and routes are stored locally on your device, with no hidden data collection or uploads to external servers. External links (such as Discord or Linktree) follow their own policies.
+* **Privacy:** Your settings and routes are stored locally on your device, with no hidden data collection and no uploads of your data to external servers. If a route includes images, the app downloads them from their link and stores them on your device; the image server may see your IP address. External links (such as Discord or Linktree) follow their own policies.
 * **Liability:** The app is provided as-is, with no guarantees of bug-free operation or ongoing availability. Features may change or stop at any time, and the author is not liable for route mistakes, game updates, OS installation or security warnings, or how each player uses the app on their account.
